@@ -3,8 +3,8 @@
 # Lab 4: Active Footprinting / Reconnaissance
 * **Name:** Jad Nafis bin Jefri
 * **Student ID:** 52215226018
+* **Class**: L01:B01
 * **Subject:** Vulnerability Analysis
-* **Submission Due Date:** 20/11/2026
 ---
 
   ## Target Setup (Victims)
