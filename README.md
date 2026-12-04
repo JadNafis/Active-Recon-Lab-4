@@ -89,7 +89,7 @@ Checked active network interfaces (`ip -br addr`) and routing table entries (`ip
 
 ---
 
-### 2. Evidence Interpretation
+### Evidence Interpretation
 * **What it proves:**
   * Ports 80/tcp (HTTP) and 443/tcp (HTTPS) are open and actively accepting connections, with traffic routed through Heroku's cloud platform.
   * Each active footprinting activity provides observable external indicators (open ports, HTTP headers, TLS certificate metadata, path responses, and HTTP method handling) from the attacker's vantage point.
