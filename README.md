@@ -20,7 +20,7 @@
 **Procedure & Explanation:**
 Checked active network interfaces (`ip -br addr`) and routing table entries (`ip route`) on the Kali Linux VM to verify IP addressing, interface state, and default gateway routing before launching active probes.
 
-Command executed: `ip -br addr, ip route'
+**Command executed:** `ip -br addr && ip route`
 
 <img width="624" height="263" alt="image" src="https://github.com/user-attachments/assets/05efef01-6936-4ff8-9b0c-f0e1423bb431" />
 
@@ -51,12 +51,12 @@ Command executed: `ip -br addr, ip route'
 <img width="906" height="355" alt="Screenshot 2026-12-04 165658" src="https://github.com/user-attachments/assets/07164b4f-7bd4-4d80-b0f0-c933c191ec37" />
 
 
-- **Findings & Explanation:** Inspected HTTP status codes, Server/platform headers, caching/proxy headers, and presence or absence of security headers. Response headers reveal edge/proxy behavior and how the application handles HTTP-to-HTTPS or client requests.
+- **Findings & Explanation:** Inspected HTTP status codes ( Server/platform headers, caching/proxy headers, and presence or absence of security headers). HTTP/2 503 from Heroku (server: Heroku, via: 2.0 heroku-router)
 
 
 ### 3. TLS / SSL Certificate & Cipher Footprinting
 
-- **Command/Action:** Inspected the TLS certificate chain, subject/SAN domains, issuer, and validity period on port 443 using openssl s_client or Nmap's ssl-cert script.
+- **Command/Action:** Inspected the TLS certificate chain, subject/SAN domains (herokuapp.com), issuer, and validity period on port 443 using openssl s_client or Nmap's ssl-cert script.
 
 <img width="915" height="928" alt="image" src="https://github.com/user-attachments/assets/4a42b032-2063-46e6-98c7-a935e981d630" />
 
@@ -83,7 +83,7 @@ Command executed: `ip -br addr, ip route'
 
 
   
-- **Findings & Explanation**: Recorded server responses to OPTIONS and application entry requests. Understanding permitted HTTP methods and front-end behavior helps scope later authorized web assessment activities.
+- **Findings & Explanation**: Recorded server responses to OPTIONS and application entry requests. Understanding permitted HTTP methods and front-end behavior helps scope later authorized web assessment activities. (HTTP/2 204 response and access-control-allow-methods: GET,HEAD,PUT,PATCH,POST,DELETE + access-control-allow-origin)
 
 
 
